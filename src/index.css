@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.toggle-btn{
+    @apply bg-purple-100 text-purple-500 cursor-pointer px-4 py-2
+}
+.toggle-btn:hover{
+    @apply bg-purple-200 font-semibold
+}
